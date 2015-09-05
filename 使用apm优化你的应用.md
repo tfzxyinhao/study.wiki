@@ -16,30 +16,31 @@
 
 1. 响应时间(Response time)
 
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144740_f496149f_663.png "在这里输入图片标题")   
+![响应时间占比](http://git.oschina.net/uploads/images/2015/0905/144740_f496149f_663.png "响应时间占比")   
 
 2. 性能指数(Apdex score)
 Apdex是一个国际通用标准，是对用户体验满意度的量化值。 
+![可用率](http://git.oschina.net/uploads/images/2015/0905/144726_00b7b030_663.png "可用率")
 
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144751_403035c3_663.png "在这里输入图片标题")
 
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144726_00b7b030_663.png "在这里输入图片标题")
 
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144707_66bb8f88_663.png "在这里输入图片标题")
+![平均响应时间](http://git.oschina.net/uploads/images/2015/0905/144751_403035c3_663.png "平均响应时间")
 
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144631_4f108eef_663.png "在这里输入图片标题")
+
+
+![响应时间](http://git.oschina.net/uploads/images/2015/0905/144631_4f108eef_663.png "响应时间")
 3. 吞吐量(Throughput)    
 
 
 4. web事物(Web transactions)
-
+![Web事物](http://git.oschina.net/uploads/images/2015/0905/144707_66bb8f88_663.png "Web事物")
 
 5. 数据库(Database)
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144652_621fd9cf_663.png "在这里输入图片标题")
+![性能指数](http://git.oschina.net/uploads/images/2015/0905/144652_621fd9cf_663.png "性能指数")
 
 
 6. 外部服务(External Service)
-![输入图片说明](http://git.oschina.net/uploads/images/2015/0905/144718_b75782e8_663.png "在这里输入图片标题")
+![总体情况](http://git.oschina.net/uploads/images/2015/0905/144718_b75782e8_663.png "总体情况")
 
 ## apm优化实例
 
