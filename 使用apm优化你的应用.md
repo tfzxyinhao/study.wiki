@@ -14,33 +14,27 @@
 
 带着以上疑问,我们看看apm能给我们提供什么
 
-1. 响应时间(Response time)
+* 响应时间(Response time)
 
 ![响应时间占比](http://git.oschina.net/uploads/images/2015/0905/144740_f496149f_663.png "响应时间占比")   
 
-2. 性能指数(Apdex score)
+* 性能指数(Apdex score)
 Apdex是一个国际通用标准，是对用户体验满意度的量化值。 
+
 ![性能指数](http://git.oschina.net/uploads/images/2015/0905/144652_621fd9cf_663.png "性能指数")
 
-
-![平均响应时间](http://git.oschina.net/uploads/images/2015/0905/144751_403035c3_663.png "平均响应时间")
-
-
-
-![响应时间](http://git.oschina.net/uploads/images/2015/0905/144631_4f108eef_663.png "响应时间")
-
-3. 吞吐量(Throughput)    
+* 吞吐量(Throughput)    
 ![可用率](http://git.oschina.net/uploads/images/2015/0905/144726_00b7b030_663.png "可用率")
 
-4. web事物(Web transactions)
+* web事物(Web transactions)
 ![Web事物](http://git.oschina.net/uploads/images/2015/0905/144707_66bb8f88_663.png "Web事物")
 
-5. 数据库(Database)
+* 数据库(Database)
+![数据库](http://git.oschina.net/uploads/images/2015/0905/181342_b54ea052_663.png "数据库")
 
+* 外部服务(External Service)
+![外部事物](http://git.oschina.net/uploads/images/2015/0905/181715_d9f60184_663.png "外部事物")
 
-
-6. 外部服务(External Service)
-![总体情况](http://git.oschina.net/uploads/images/2015/0905/144718_b75782e8_663.png "总体情况")
 
 ## apm优化实例
 
