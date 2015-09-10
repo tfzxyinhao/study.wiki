@@ -19,7 +19,7 @@
 ![响应时间占比](http://git.oschina.net/uploads/images/2015/0905/144740_f496149f_663.png "响应时间占比")   
 
 * 性能指数(Apdex score)    
-[Apdex](https://oneapm.kf5.com/posts/view/48216/)是一个国际通用标准，是对用户体验满意度的量化值。 
+[Apdex](http://news.oneapm.com/tag/apdex/)是一个国际通用标准，是对用户体验满意度的量化值。 
 
 ![性能指数](http://git.oschina.net/uploads/images/2015/0905/144652_621fd9cf_663.png "性能指数")
 
