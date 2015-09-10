@@ -33,7 +33,7 @@
 ![数据库](http://git.oschina.net/uploads/images/2015/0905/181342_b54ea052_663.png "数据库")
 
 * 外部服务(External Service)
-![外部事物](http://git.oschina.net/uploads/images/2015/0905/181715_d9f60184_663.png "外部事物")
+![外部服务](http://git.oschina.net/uploads/images/2015/0905/181715_d9f60184_663.png "外部服务")
 
 
 ## <a id="Instance"></a>OneAPM优化实例
