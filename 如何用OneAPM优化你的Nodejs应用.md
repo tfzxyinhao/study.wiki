@@ -26,8 +26,8 @@
 * 吞吐量(Throughput)    
 ![可用率](http://git.oschina.net/uploads/images/2015/0905/144726_00b7b030_663.png "可用率")
 
-* Web事物(Web transactions)
-![Web事物](http://git.oschina.net/uploads/images/2015/0905/144707_66bb8f88_663.png "Web事物")
+* Web事务(Web transactions)
+![Web事务](http://git.oschina.net/uploads/images/2015/0905/144707_66bb8f88_663.png "Web事务")
 
 * 数据库(Database)
 ![数据库](http://git.oschina.net/uploads/images/2015/0905/181342_b54ea052_663.png "数据库")
